@@ -148,12 +148,6 @@ const slides: Slide[] = [
   },
   {
     type: 'image',
-    src: '/images/god_mother_and_father.jpeg',
-    title: '',
-    subtitle: '',
-  },
-  {
-    type: 'image',
     src: '/images/me_baby_and_parents.jpeg',
     title: '',
     subtitle: '',
